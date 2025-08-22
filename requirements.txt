@@ -1,0 +1,6 @@
+img2table
+paddleocr
+opencv-contrib-python
+pdf2image
+pillow
+numpy
